@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Lottery Game</title>
+    <link rel="icon" href="./pictures/urlicon.png" sizes="16x16">
+    <style>
+        body {
+          font-family: Arial, sans-serif;
+          margin: 0;
+          padding: 0;
+          background: #f4f4f9;
+          color: #333;
+          display: flex;
+          flex-direction: column;
+          min-height: 100vh; /* ensures footer goes to bottom */
+        }
+
+        header {
+          display: flex;
+          justify-content: space-between;
+          background: green;
+          color: white;
+          text-align: center;
+          padding: 10px 20px 5px 20px;
+        }
+
+        .logo{
+           margin-top: 10px;
+           height:45px;
+           width:55px;
+        }
+
+        header h1 {
+          font-size: 28px;
+        }
+
+        .container {
+          max-width: 900px;
+          margin: 30px auto;
+          padding: 20px;
+          background: white;
+          border-radius: 8px;
+          box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+          flex: 1; /* pushes footer to bottom */
+        }
+
+        h2 {
+          color: #4CAF50;
+        }
+
+        p {
+          line-height: 1.6;
+        }
+        a{
+          display: flex;
+          align-items: center;
+          text-decoration: none;
+          color:white;
+          font-weight: bold;
+          font-size: 25px;
+        }
+
+        footer {
+          background: #333;
+          color: white;
+          text-align: center;
+          padding: 15px;
+          font-size: 20px;
+        }
+
+        @media (max-width: 768px) {
+          header h1 {
+            font-size: 1.6rem;
+          }
+
+          .container {
+            margin: 10px;
+            padding: 15px;
+          }
+
+          h2 {
+            font-size: 1.2rem;
+          }
+
+          p {
+            font-size: 0.95rem;
+          }
+        }
+        @media (max-width: 480px) {
+
+          .logo{
+              margin-top: 5px;
+              height: 30px;
+              width: 30px;
+           }
+          header h1 {
+            font-size: 1rem;
+          }
+          footer {
+              font-size: 12px;
+          }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img class="logo" src="/pictures/logo.png"/>
+    <h1>About the RC Lottery Game</h1>
+    <a href="/home">Home</a>
+</header>
+
+<div class="container">
+    <h2>Welcome to the RC Lottery Game!</h2>
+    <p>
+        The Lottery Game is a fun and exciting web-based game where you can test your luck.
+        Players pick numbers by clicking the button, and if your chosen numbers match the winning draw, you win!
+    </p>
+
+    <h2>How It Works</h2>
+    <p>
+        1. First sign up with your details if you don't have an account.<br>
+        2. Sign in with the credentials you've just created.<br>
+        3. Later you get a home page.<br>
+        4. Now you need to add your bank details for buying the ticket and the minimum amount to deposit is 500 rs.<br>
+        5. Now, Select your lucky numbers by clicking the PICK A NUMBER button and your amount will be deducted from the
+        current balance.<br>
+        6. Wait for the draw to reveal the results.<br>
+        7. After sometime the result will be declared. <br>
+        8. Match numbers to win rewards!
+    </p>
+
+    <h2>Our Mission</h2>
+    <p>
+        We created this game to bring entertainment and joy while letting you challenge your luck.
+        It’s simple, fair, and purely for fun!
+    </p>
+</div>
+
+<footer>
+    <p>&copy; 2025 Lottery Game. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

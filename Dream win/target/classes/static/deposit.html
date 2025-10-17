@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link href="css/logincss.css" rel="stylesheet">
+    <link href="css/homecss.css" rel="stylesheet">
+    <link href="css/insidehome.css" rel="stylesheet">
+    <link rel="icon" href="pictures/urlicon.png" type="image/png">
+    <style>
+        form{
+            max-width: 700px;
+            width: 100%;
+        }
+        label{
+            font-weight: bolder;
+        }
+    </style>
+</head>
+<body>
+<div class="title">
+    <div class="logoandmenu">
+        <div>
+            <img src="pictures/menu.png" height="40px" width="60px" onclick="toggleMenu()"/>
+            <div class="sidebar" id="sidebar">
+                <img src="pictures/menuCloser.png" height="30px" width="35px" onclick="menuCloser()"/>
+                <ul>
+                    <li><a href="../../webapp/WEB-INF/jsp/home.jsp">Home</a></li>
+
+                    <li><a href="../../webapp/WEB-INF/jsp/userinfo.jsp">User Info</a></li>
+                    <li><a href="deposit.html">Deposit</a></li>
+                    <li><a href="../../webapp/WEB-INF/jsp/accountDetails.jsp">Bank Details</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Logout</a></li>
+                </ul>
+            </div>
+        </div>
+        <img src="pictures/logo.png" height="40px" width="45px"/>
+    </div>
+    <h1 >RC Lottery Game</h1>
+    <button type="submit" class="signout">Logout</button>
+</div>
+<div class="form-container">
+
+    <form action="#" method="post">
+        <h2>Deposit Amount</h2>
+
+        <label for="account-holder-name">Account Holder Name</label>
+        <input type="text" name="account-holder-name" id="account-holder-name" placeholder="Account Holder NAme" value={{username}}>
+        <span id="account-holder-nameinvalid"></span>
+
+        <label for="account-number">Account Number</label>
+        <input type="text" name="account-number" id="account-number" placeholder="Account Number" value={{username}}>
+        <span id="account-numberinvalid"></span>
+
+        <label for="ifsc-code">IFSC Code</label>
+        <input type="text" name="ifsc-code" id="ifsc-code" placeholder="IFSC Code" value={{username}}>
+        <span id="ifsc-codeinvalid"></span>
+
+        <label for="bank-name">Bank Name</label>
+        <input type="text" name="bank-name" id="bank-name" placeholder="Bank Name" value={{username}}>
+        <span id="bank-nameinvalid"></span>
+
+        <div>
+            <label for="bank-name">Deposit Amount</label>
+            <input type="number" name="depositamount" id="depositamount" placeholder="Username">
+        </div>
+        <span id="depositinvalid"></span>
+
+        <button type="submit" >Submit</button>
+    </form>
+</div>
+<script src="js/home.js"></script>
+</body>
+</html>

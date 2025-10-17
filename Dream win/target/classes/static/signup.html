@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="css/logincss.css" rel="stylesheet">
+    <link rel="icon" href="pictures/urlicon.png" type="image/png">
+    <style>
+        label{
+            font-weight: bolder;
+        }
+        input{
+            margin-top:5px;
+        }
+    </style>
+</head>
+
+<body>
+<div class="title">
+    <img src="pictures/logo.png" height="40px" width="45px" />
+    <h1>RC Lottery Game</h1>
+    <h2><a href="#" style="color:white;text-decoration:none;">About game</a></h2>
+</div>
+<!-- ✅ wrapper to center login box only -->
+
+<div class="form-container">
+    <form class="form" id="signupform" action="/adduserdata" method="post">
+        <h2>Sign up</h2>
+        <div>
+            <label>Enter your first name</label>
+            <input id="firstname" name="firstname" type="text" placeholder="Enter your first name here" required>
+        </div>
+        <span id="firstnameinvalid"></span>
+
+        <div>
+            <label>Enter your second name</label>
+            <input id="lastname" name="lastname" type="text" placeholder="Enter your second name here" required>
+        </div>
+        <span id="lastnameinvalid"></span>
+
+        <div>
+            <label>Enter your E-mail</label>
+            <input id="email" name="email" type="email" placeholder="Enter your E-mail here" required>
+        </div>
+        <span id="emailinvalid"></span>
+
+
+        <div>
+            <label>Create a password</label>
+            <div class="showPassword">
+                <input id="password" name="password" type="password" placeholder="Enter your password " required>
+                <span id="toggle-showPassword" onclick="togglePassword(this,'password')">🙈</span>
+            </div>
+        </div>
+        <span id="passwordinvalid"></span>
+
+        <div>
+            <label>Confirm password</label>
+            <div class="showPassword">
+                <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Enter your confirm password" required>
+                <span id="toggle-showConfirmPassword" onclick="togglePassword(this,'confirmPassword')">🙈</span>
+            </div>
+        </div>
+        <span id="cpasswordinvalid"></span>
+
+        <button onclick="validation(event,'signup','signupform')">Submit</button>
+    </form>
+</div>
+<script src="js/userCredentialsValidation.js"></script>
+<script src="js/toggle.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="icon" type="image/png" href="pictures/urlicon.png">
+    <link href="css/logincss.css" rel="stylesheet">
+    <style>
+        h3{
+          padding:5px 8px;
+          border-radius:5px;
+          background-color:yellow;
+          cursor:pointer;
+          color:black;
+        }
+    </style>
+</head>
+
+<body>
+<div class="title">
+    <img alt="logo" src="/pictures/logo.png" />
+    <h1>RC Lottery Game</h1>
+    <div style="display: flex; align-items: center;gap:10px;">
+        <h3><a href="aboutGame.html" style="color:black;font-size:15px;text-decoration:none;">About game</a></h3>
+        <h3><a href="/contactus" style="color:black;font-size:15px;text-decoration:none;">Contact us</a></h3>
+    </div>
+</div>
+
+<div class="form-container">
+    <form class="form" id="loginform" action="/logincheck" method="get">
+        <h2>Login</h2>
+        <p id="invalidcredentials" style="color:red"></p>
+
+        <div>
+            <input id="email" name="email" type="email" placeholder="Enter your E-mail" required>
+            <span id="emailinvalid"></span>
+        </div>
+
+        <div class="showPassword">
+            <input id="password" name="password" type="password" placeholder="Enter your password" required>
+            <span id="toggle-showPassword" onclick="togglePassword(this,'password')">🙈</span>
+        </div>
+
+        <span id="passwordinvalid"></span>
+        <button type="submit" onclick="validation(event,'login','loginform')">Submit</button>
+
+        <p>Don't have an account? <a href="signup.html">Sign up</a></p>
+    </form>
+</div>
+<script src="js/userCredentialsValidation.js"></script>
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const error = params.get("error");
+    if (error) {
+        document.getElementById("invalidcredentials").textContent = error;
+    }
+</script>
+<script src="js/toggle.js"></script>
+</body>
+</html>
